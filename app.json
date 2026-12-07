@@ -4,6 +4,6 @@
   "versionCode": 1,
   "versionName": "1.0.0",
   "backgroundColor": "#0E1330",
-  "privacyUrl": "",
-  "configUrl": ""
+  "privacyUrl": "https://whatsappgroupsjoiner.github.io/privacy.html",
+  "configUrl": "https://whatsappgroupsjoiner.github.io/config.json"
 }
