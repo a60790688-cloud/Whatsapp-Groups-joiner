@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "794279075015",
+    "firebase_url": "https://whatsapp-group-joiner-86727-default-rtdb.firebaseio.com",
+    "project_id": "whatsapp-group-joiner-86727",
+    "storage_bucket": "whatsapp-group-joiner-86727.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:794279075015:android:0ffe59b7dd8395d22c72e2",
+        "android_client_info": {
+          "package_name": "com.asadmunir.groupspoetryrewards"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "794279075015-3fl2v6rimj0hepqnhd7orv14r1g9qchi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHax3Si18oZ0aUy9dg8_NKq9uAIAf31oM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "794279075015-3fl2v6rimj0hepqnhd7orv14r1g9qchi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
