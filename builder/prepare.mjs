@@ -62,8 +62,8 @@ sh('npm install', 'app');
 sh('npx cap add android', 'app');
 
 // 5. icon (icon.png in the repo root, 1024x1024)
-if (fs.existsSync('icon.png')) {
-  fs.mkdirSync('app/assets', { recursive: true }); fs.copyFileSync('icon.png', 'app/assets/icon.png');
+if (fs.existsSync('icon.jpeg')) {
+  fs.mkdirSync('app/assets', { recursive: true }); fs.copyFileSync('icon.jpeg', 'app/assets/icon.png');
   sh(`npx capacitor-assets generate --android --iconBackgroundColor "${app.backgroundColor || '#0E1330'}" --splashBackgroundColor "${app.backgroundColor || '#0E1330'}"`, 'app');
 }
 
